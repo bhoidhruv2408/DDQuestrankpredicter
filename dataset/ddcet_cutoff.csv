@@ -1,0 +1,183 @@
+year,college_name,branch,category,opening_rank,closing_rank,city,college_type
+2024,LDCE Ahmedabad,Computer Engineering,OP,16,165,Ahmedabad,Government
+2024,LDCE Ahmedabad,Information Technology,OP,51,161,Ahmedabad,Government
+2024,LDCE Ahmedabad,Computer Engineering,EW,55,163,Ahmedabad,Government
+2024,LDCE Ahmedabad,Computer Engineering,SE,65,163,Ahmedabad,Government
+2024,LDCE Ahmedabad,AI And Machine Learning,OP,190,163,Ahmedabad,Government
+2024,LDCE Ahmedabad,Mechanical Engineering,OP,89,161,Ahmedabad,Government
+2024,LDCE Ahmedabad,Civil Engineering,OP,38,168,Ahmedabad,Government
+2024,LDCE Ahmedabad,EC Engineering,OP,110,146,Ahmedabad,Government
+2024,LDCE Ahmedabad,Chemical Engineering,OP,134,154,Ahmedabad,Government
+2024,Nirma University Ahmedabad,Computer Science & Engineering,OP,93,183,Ahmedabad,Private
+2024,Nirma University Ahmedabad,Computer Science & Engineering,EW,81,162,Ahmedabad,Private
+2024,Nirma University Ahmedabad,Computer Science & Engineering,SE,72,156,Ahmedabad,Private
+2024,Nirma University Ahmedabad,Computer Science & Engineering,SC,48,155,Ahmedabad,Private
+2024,Nirma University Ahmedabad,EC Engineering,OP,93,148,Ahmedabad,Private
+2024,Nirma University Ahmedabad,Mechanical Engineering,OP,24,167,Ahmedabad,Private
+2024,Nirma University Ahmedabad,Chemical Engineering,OP,99,115,Ahmedabad,Private
+2024,Nirma University Ahmedabad,Civil Engineering,OP,88,174,Ahmedabad,Private
+2024,VGEC Ahmedabad,Computer Engineering,OP,158,165,Ahmedabad,Government
+2024,VGEC Ahmedabad,Computer Engineering,EW,133,157,Ahmedabad,Government
+2024,VGEC Ahmedabad,Information Technology,OP,157,161,Ahmedabad,Government
+2024,VGEC Ahmedabad,Information Technology,EW,148,157,Ahmedabad,Government
+2024,VGEC Ahmedabad,CSE Data Science,OP,137,157,Ahmedabad,Government
+2024,VGEC Ahmedabad,IC Technology,OP,142,151,Ahmedabad,Government
+2024,VGEC Ahmedabad,Mechanical Engineering,OP,111,135,Ahmedabad,Government
+2024,VGEC Ahmedabad,EC Engineering,OP,89,128,Ahmedabad,Government
+2024,PDEU Gandhinagar,Computer Engineering,OP,149,168,Gandhinagar,Private
+2024,PDEU Gandhinagar,Computer Engineering,EW,121,148,Gandhinagar,Private
+2024,PDEU Gandhinagar,Computer Science Business Systems,OP,126,148,Gandhinagar,Private
+2024,PDEU Gandhinagar,IC Technology,OP,121,156,Gandhinagar,Private
+2024,PDEU Gandhinagar,Mechanical Engineering,OP,80,138,Gandhinagar,Private
+2024,PDEU Gandhinagar,Chemical Engineering,OP,17,117,Gandhinagar,Private
+2024,PDEU Gandhinagar,Civil Engineering,OP,32,127,Gandhinagar,Private
+2024,PDEU Gandhinagar,EC Engineering,OP,51,145,Gandhinagar,Private
+2024,DDU GIA Nadiad,Computer Engineering,OP,163,169,Nadiad,Government
+2024,DDU GIA Nadiad,EC Engineering,OP,105,161,Nadiad,Government
+2024,DDU GIA Nadiad,Chemical Engineering,OP,127,142,Nadiad,Government
+2024,DDU GIA Nadiad,Civil Engineering,OP,92,101,Nadiad,Government
+2024,DDU SFI Nadiad,Computer Engineering,OP,153,157,Nadiad,Private
+2024,DDU SFI Nadiad,Information Technology,OP,138,149,Nadiad,Private
+2024,DDU SFI Nadiad,Chemical Engineering,OP,91,121,Nadiad,Private
+2024,DDU SFI Nadiad,Mechanical Engineering,OP,33,109,Nadiad,Private
+2024,BVM GIA VVNagar,Computer Engineering,OP,153,159,Anand,Government
+2024,BVM GIA VVNagar,Computer Engineering,EW,151,152,Anand,Government
+2024,BVM GIA VVNagar,Electronics Engineering,OP,45,143,Anand,Government
+2024,BVM GIA VVNagar,Mechanical Engineering,OP,110,150,Anand,Government
+2024,BVM GIA VVNagar,Civil Engineering,OP,85,126,Anand,Government
+2024,BVM GIA VVNagar,Electrical Engineering,OP,107,121,Anand,Government
+2024,MSU GIA Vadodara,Computer Science Engineering,OP,159,172,Vadodara,Government
+2024,MSU GIA Vadodara,Computer Science Engineering,EW,156,157,Vadodara,Government
+2024,MSU GIA Vadodara,Chemical Engineering,OP,133,142,Vadodara,Government
+2024,MSU GIA Vadodara,Mechanical Engineering,OP,123,150,Vadodara,Government
+2024,MSU GIA Vadodara,Civil Engineering,OP,102,141,Vadodara,Government
+2024,MSU GIA Vadodara,Electrical Engineering,OP,122,135,Vadodara,Government
+2024,GEC Surat,Computer Engineering,OP,145,162,Surat,Government
+2024,GEC Surat,Computer Engineering,EW,137,140,Surat,Government
+2024,GEC Surat,Computer Engineering,SE,125,140,Surat,Government
+2024,GEC Surat,Mechanical Engineering,OP,84,137,Surat,Government
+2024,GEC Surat,Civil Engineering,OP,63,123,Surat,Government
+2024,GEC Surat,Electrical Engineering,OP,92,134,Surat,Government
+2024,GEC Surat,EC Engineering,OP,29,113,Surat,Government
+2024,GEC Rajkot,Computer Engineering,OP,127,137,Rajkot,Government
+2024,GEC Rajkot,Computer Engineering,EW,125,127,Rajkot,Government
+2024,GEC Rajkot,Computer Engineering,SE,115,127,Rajkot,Government
+2024,GEC Rajkot,Computer Engineering,SC,93,95,Rajkot,Government
+2024,GEC Rajkot,AI And Data Science,OP,113,127,Rajkot,Government
+2024,GEC Rajkot,Mechanical Engineering,OP,62,96,Rajkot,Government
+2024,GEC Rajkot,Electrical Engineering,OP,94,109,Rajkot,Government
+2024,GEC Rajkot,Civil Engineering,OP,20,138,Rajkot,Government
+2024,GEC Rajkot,EC Engineering,OP,30,99,Rajkot,Government
+2024,GEC Gandhinagar,Computer Engineering,OP,144,153,Gandhinagar,Government
+2024,GEC Gandhinagar,Computer Engineering,EW,139,143,Gandhinagar,Government
+2024,GEC Gandhinagar,Information Technology,OP,140,146,Gandhinagar,Government
+2024,GEC Gandhinagar,Information Technology,EW,131,138,Gandhinagar,Government
+2024,GEC Gandhinagar,Mechanical Engineering,OP,88,120,Gandhinagar,Government
+2024,GEC Gandhinagar,Electrical Engineering,OP,94,115,Gandhinagar,Government
+2024,GEC Gandhinagar,Civil Engineering,OP,86,102,Gandhinagar,Government
+2024,GEC Gandhinagar,EC Engineering,OP,22,93,Gandhinagar,Government
+2024,GEC Bharuch,Computer Engineering,OP,116,139,Bharuch,Government
+2024,GEC Bharuch,Computer Engineering,EW,113,114,Bharuch,Government
+2024,GEC Bharuch,Computer Engineering,SE,105,115,Bharuch,Government
+2024,GEC Bharuch,Chemical Engineering,OP,121,138,Bharuch,Government
+2024,GEC Bharuch,Mechanical Engineering,OP,15,120,Bharuch,Government
+2024,GEC Bharuch,Electrical Engineering,OP,77,172,Bharuch,Government
+2024,GEC Bharuch,Civil Engineering,OP,15,127,Bharuch,Government
+2024,GEC Bhavnagar,Computer Engineering,OP,139,153,Bhavnagar,Government
+2024,GEC Bhavnagar,Computer Engineering,EW,138,138,Bhavnagar,Government
+2024,GEC Bhavnagar,Information Technology,OP,130,157,Bhavnagar,Government
+2024,GEC Bhavnagar,IC Technology,OP,97,130,Bhavnagar,Government
+2024,GEC Bhavnagar,Mechanical Engineering,OP,13,128,Bhavnagar,Government
+2024,GEC Bhavnagar,Civil Engineering,OP,38,128,Bhavnagar,Government
+2024,GEC Bhavnagar,Electrical Engineering,OP,21,101,Bhavnagar,Government
+2024,GEC Modasa,Computer Engineering,OP,100,127,Gandhinagar,Government
+2024,GEC Modasa,Computer Engineering,EW,87,95,Gandhinagar,Government
+2024,GEC Modasa,Information Technology,OP,97,123,Gandhinagar,Government
+2024,GEC Modasa,Mechanical Engineering,OP,28,89,Gandhinagar,Government
+2024,GEC Palanpur,Computer Engineering,OP,90,122,Palanpur,Government
+2024,GEC Palanpur,Computer Engineering,EW,78,90,Palanpur,Government
+2024,GEC Palanpur,Mechanical Engineering,OP,39,102,Palanpur,Government
+2024,GEC Palanpur,Civil Engineering,OP,30,122,Palanpur,Government
+2024,GEC Patan,Computer Science Engineering,OP,101,143,Patan,Government
+2024,GEC Patan,Computer Science Engineering,EW,86,97,Patan,Government
+2024,GEC Patan,Mechanical Engineering,OP,25,79,Patan,Government
+2024,GEC Dahod,Computer Engineering,OP,94,115,Dahod,Government
+2024,GEC Dahod,EC Engineering,OP,56,115,Dahod,Government
+2024,GEC Dahod,Mechanical Engineering,OP,47,108,Dahod,Government
+2024,GEC Valsad,Chemical Engineering,OP,52,114,Valsad,Government
+2024,GEC Valsad,Mechanical Engineering,OP,22,80,Valsad,Government
+2024,GEC Valsad,Civil Engineering,OP,26,106,Valsad,Government
+2024,GEC Valsad,Electrical Engineering,OP,80,92,Valsad,Government
+2024,Sarvajanik SCET Surat,Computer Engineering,OP,133,144,Surat,Private
+2024,Sarvajanik SCET Surat,Information Technology,OP,128,140,Surat,Private
+2024,Sarvajanik SCET Surat,Mechanical Engineering,OP,75,121,Surat,Private
+2024,Sarvajanik SCET Surat,Civil Engineering,OP,60,110,Surat,Private
+2024,Sarvajanik SCET Surat,Electrical Engineering,OP,80,118,Surat,Private
+2024,Silver Oak University Ahmedabad,Computer Engineering,OP,110,132,Ahmedabad,Private
+2024,Silver Oak University Ahmedabad,Information Technology,OP,105,128,Ahmedabad,Private
+2024,Silver Oak University Ahmedabad,Mechanical Engineering,OP,55,100,Ahmedabad,Private
+2024,Silver Oak University Ahmedabad,Civil Engineering,OP,40,90,Ahmedabad,Private
+2024,Charotar University Anand,Computer Engineering,OP,120,145,Anand,Private
+2024,Charotar University Anand,Information Technology,OP,112,138,Anand,Private
+2024,Charotar University Anand,Mechanical Engineering,OP,70,118,Anand,Private
+2024,Charotar University Anand,Chemical Engineering,OP,55,102,Anand,Private
+2024,GIT Gandhinagar,Computer Engineering,OP,130,148,Gandhinagar,Private
+2024,GIT Gandhinagar,Information Technology,OP,120,140,Gandhinagar,Private
+2024,GIT Gandhinagar,Mechanical Engineering,OP,65,110,Gandhinagar,Private
+2024,LDRP Gandhinagar,Computer Engineering,OP,118,142,Gandhinagar,Private
+2024,LDRP Gandhinagar,Information Technology,OP,108,135,Gandhinagar,Private
+2024,LDRP Gandhinagar,EC Engineering,OP,70,112,Gandhinagar,Private
+2024,SCET Surat,Computer Engineering,OP,125,145,Surat,Private
+2024,SCET Surat,Information Technology,OP,115,138,Surat,Private
+2024,SCET Surat,Mechanical Engineering,OP,68,115,Surat,Private
+2024,CGPIT Surat,Computer Engineering,OP,108,130,Surat,Private
+2024,CGPIT Surat,Information Technology,OP,98,122,Surat,Private
+2024,CGPIT Surat,Mechanical Engineering,OP,55,100,Surat,Private
+2024,SVIT Vasad,Computer Engineering,OP,135,150,Anand,Private
+2024,SVIT Vasad,Information Technology,OP,125,145,Anand,Private
+2024,SVIT Vasad,Mechanical Engineering,OP,80,125,Anand,Private
+2024,SVIT Vasad,Chemical Engineering,OP,60,108,Anand,Private
+2024,GEC Kutch,Computer Engineering,OP,95,120,Kutch,Government
+2024,GEC Kutch,Mechanical Engineering,OP,45,98,Kutch,Government
+2024,GEC Kutch,Civil Engineering,OP,30,88,Kutch,Government
+2024,GEC Patan,Electrical Engineering,OP,20,75,Patan,Government
+2024,Indus University Ahmedabad,Computer Engineering,OP,95,120,Ahmedabad,Private
+2024,Indus University Ahmedabad,Information Technology,OP,88,112,Ahmedabad,Private
+2024,Indus University Ahmedabad,Mechanical Engineering,OP,45,88,Ahmedabad,Private
+2024,SAL Engineering Ahmedabad,Computer Engineering,OP,100,125,Ahmedabad,Private
+2024,SAL Engineering Ahmedabad,Information Technology,OP,92,118,Ahmedabad,Private
+2024,SAL Engineering Ahmedabad,Mechanical Engineering,OP,48,92,Ahmedabad,Private
+2024,IITE Ahmedabad,Computer Engineering,OP,105,128,Ahmedabad,Private
+2024,IITE Ahmedabad,Information Technology,OP,98,122,Ahmedabad,Private
+2024,IITE Ahmedabad,EC Engineering,OP,65,105,Ahmedabad,Private
+2024,GEC Surat,Information Technology,OP,132,148,Surat,Government
+2024,DDU GIA Nadiad,Information Technology,OP,142,155,Nadiad,Government
+2024,LDCE Ahmedabad,Information Technology,EW,45,150,Ahmedabad,Government
+2024,LDCE Ahmedabad,Computer Engineering,SC,30,140,Ahmedabad,Government
+2024,Nirma University Ahmedabad,Information Technology,OP,100,175,Ahmedabad,Private
+2024,PDEU Gandhinagar,Information Technology,OP,130,158,Gandhinagar,Private
+2023,LDCE Ahmedabad,Computer Engineering,OP,18,162,Ahmedabad,Government
+2023,LDCE Ahmedabad,Information Technology,OP,55,158,Ahmedabad,Government
+2023,Nirma University Ahmedabad,Computer Science & Engineering,OP,95,180,Ahmedabad,Private
+2023,VGEC Ahmedabad,Computer Engineering,OP,155,162,Ahmedabad,Government
+2023,PDEU Gandhinagar,Computer Engineering,OP,145,165,Gandhinagar,Private
+2023,DDU GIA Nadiad,Computer Engineering,OP,160,166,Nadiad,Government
+2023,BVM GIA VVNagar,Computer Engineering,OP,150,156,Anand,Government
+2023,MSU GIA Vadodara,Computer Science Engineering,OP,155,168,Vadodara,Government
+2023,GEC Surat,Computer Engineering,OP,140,158,Surat,Government
+2023,GEC Rajkot,Computer Engineering,OP,122,133,Rajkot,Government
+2023,GEC Gandhinagar,Computer Engineering,OP,140,150,Gandhinagar,Government
+2023,GEC Bharuch,Computer Engineering,OP,112,135,Bharuch,Government
+2023,GEC Bhavnagar,Computer Engineering,OP,135,150,Bhavnagar,Government
+2023,GEC Modasa,Computer Engineering,OP,96,123,Gandhinagar,Government
+2023,GEC Palanpur,Computer Engineering,OP,86,118,Palanpur,Government
+2023,Sarvajanik SCET Surat,Computer Engineering,OP,128,140,Surat,Private
+2023,Silver Oak University Ahmedabad,Computer Engineering,OP,105,128,Ahmedabad,Private
+2023,Charotar University Anand,Computer Engineering,OP,115,140,Anand,Private
+2022,LDCE Ahmedabad,Computer Engineering,OP,20,160,Ahmedabad,Government
+2022,LDCE Ahmedabad,Information Technology,OP,58,155,Ahmedabad,Government
+2022,Nirma University Ahmedabad,Computer Science & Engineering,OP,98,178,Ahmedabad,Private
+2022,VGEC Ahmedabad,Computer Engineering,OP,152,160,Ahmedabad,Government
+2022,GEC Surat,Computer Engineering,OP,135,155,Surat,Government
+2022,GEC Rajkot,Computer Engineering,OP,118,130,Rajkot,Government
+2022,GEC Gandhinagar,Computer Engineering,OP,136,148,Gandhinagar,Government
